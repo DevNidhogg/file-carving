@@ -1,0 +1,4 @@
+Recovered: 1 | Candidates: 1 | Report: /tmp/carving-test16808566721980432094/out/recovery-0c1cc2fd-01f4-4b24-b0ec-1a4da29db455.tsv
+Carving tests passed
+Recovered: 3 | Candidates: 3 | Report: /tmp/regression-12119930978794886712/recovered/recovery-ac803be7-6dc7-4961-ac19-24c38bc0ffa0.tsv
+FileCarving: regression passed
